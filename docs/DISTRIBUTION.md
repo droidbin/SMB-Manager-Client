@@ -4,9 +4,9 @@
 
 | 구분 | 배포 | 상태 |
 |---|---|---|
-| 정식 | [V2.0.18](https://github.com/droidbin/SMB-Manager-for-KCAA/releases/tag/V2.0.18) | 현재 정식 Latest · 파일 버전 2.0.165.0 · 직원 설치본, 1.7.7·1.7.8용 직접 업데이트 zip(`SMB-Manager-1.7-Direct-Update-V2.0.18.zip`) |
-| 관리자 전용 정식 | [V2.1.3](https://github.com/droidbin/SMB-Manager-for-KCAA/releases/tag/V2.1.3) | 정식이지만 Latest 아님(Latest는 V2.0.18 유지, 1.7 직접 업데이트 경로 보호) · 파일 버전 2.1.164.0 · 관리자 암호 ZIP만 포함 |
-| 전환 | [V1.7.14](https://github.com/droidbin/SMB-Manager-for-KCAA/releases/tag/V1.7.14) | 1.7.9~1.7.12를 2.0.10으로 옮기는 전환용 zip(설치 파일 = 2.0.10, 이후 업데이트 확인으로 2.0.18) |
+| 정식 | [V2.0.18](https://github.com/droidbin/SMB-Manager-Client/releases/tag/V2.0.18) | 현재 정식 Latest · 파일 버전 2.0.165.0 · 직원 설치본, 1.7.7·1.7.8용 직접 업데이트 zip(`SMB-Manager-1.7-Direct-Update-V2.0.18.zip`) |
+| 관리자 전용 정식 | [V2.1.3](https://github.com/droidbin/SMB-Manager-Client/releases/tag/V2.1.3) | 정식이지만 Latest 아님(Latest는 V2.0.18 유지, 1.7 직접 업데이트 경로 보호) · 파일 버전 2.1.164.0 · 관리자 암호 ZIP만 포함 |
+| 전환 | [V1.7.14](https://github.com/droidbin/SMB-Manager-Client/releases/tag/V1.7.14) | 1.7.9~1.7.12를 2.0.10으로 옮기는 전환용 zip(설치 파일 = 2.0.10, 이후 업데이트 확인으로 2.0.18) |
 
 **현재 정식보다 낮은 버전은 GitHub에서 받을 수 없습니다(2026-11-07부터).**
 - 이전 릴리스는 초안으로 내려 공개 목록과 다운로드 주소에서 제외했습니다.
